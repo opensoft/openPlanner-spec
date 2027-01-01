@@ -1,0 +1,10 @@
+schema: spec-driven
+created: 2026-12-31
+origin:
+  kind: ad_hoc
+  id: openPlanner:adhoc:2026-12-31-watch-agent-tasks
+  reason: >-
+    Brett Heap asked for the rules of openPlanner 0.1: a planner for working
+    with AI agents that runs on its own and starts with Hermes Agent.
+  proposed_by: Claude at Brett Heap's request
+  proposed_on: '2026-12-31'
