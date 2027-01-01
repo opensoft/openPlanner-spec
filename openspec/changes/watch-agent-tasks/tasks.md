@@ -3,13 +3,14 @@
 ## 1. Agree
 
 - [x] 1.1 Have an independent reviewer check the rules. It found 14 problems, four of them blocking. This version answers them.
-- [x] 1.2 Have the corrected rules checked again. Two blocking problems and nine smaller ones were left. This version answers them, and these last edits have not been checked again.
-- [ ] 1.3 Have the owner read and ratify them.
+- [x] 1.2 Have the corrected rules checked again. Two blocking problems and nine smaller ones were left. The next version answered them.
+- [x] 1.3 Have the last edits checked, and have a fresh reader check the result. The check found four bigger problems and four smaller ones. The fresh reader found three blocking ones and six smaller ones. The biggest was that every start of Hermes's command line can change its settings. The same reader checked the answers, found nothing blocking and two small points. This version answers those too.
+- [ ] 1.4 Have the owner read and ratify them.
 
 ## 2. Prepare
 
 - [ ] 2.1 Add the automatic OpenSpec check to this repository. Verify that it fails on a broken rule.
-- [ ] 2.2 Hand off to one Speckit feature. Verify that every scenario here has a test in its plan.
+- [ ] 2.2 Hand off to one Speckit feature. Verify that every scenario, and every rule without a scenario, has a test in its plan.
 
 ## 3. Build
 

@@ -26,10 +26,10 @@ SHALL need no key and no AI model.
 In this version, openPlanner SHALL accept connections only from the computer that it runs on. It
 SHALL refuse requests that another website makes through the user's browser, and requests from anyone
 who has not opened it with the secret link that it gives the user at start. The link SHALL work
-once and SHALL then be replaced by a sign-in that stays in that browser and that scripts can't read. The user SHALL be able
-to get a new link from the computer's command line without losing any work.
-The secret SHALL NOT stay in the page address, be passed to another site or be visible to other users
-of the computer. openPlanner SHALL send nothing to another computer, and SHALL NOT make the agent
+once and SHALL then be replaced by a sign-in that stays in that browser and that scripts can't read.
+The user SHALL be able to get a new link from the computer's command line without losing any work. Every
+older link that was not used SHALL then stop working. The secret SHALL NOT stay in the page address, be
+passed to another site or be visible to other users of the computer. openPlanner SHALL send nothing to another computer, and SHALL NOT make the agent
 system do so. Its files SHALL be readable only by the user account that runs it.
 
 #### Scenario: Another computer tries to connect
@@ -47,6 +47,10 @@ system do so. Its files SHALL be readable only by the user account that runs it.
 #### Scenario: The start link is used again
 - **WHEN** someone opens the start link after the user has used it
 - **THEN** openPlanner refuses it
+
+#### Scenario: The user needs a new link
+- **WHEN** the user gets a new link from the command line before the first one was used
+- **THEN** the new link opens openPlanner with all missions unchanged, and the first one is refused
 
 ### Requirement: Text from tasks is only text
 
